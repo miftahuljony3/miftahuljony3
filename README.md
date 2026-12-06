@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="Miftahul Jony - DevOps and Infrastructure Architect" width="100%" />
+</p>
+
 <div align="center">
 
 # Hi, I'm Miftahul Jony
